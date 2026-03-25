@@ -1,0 +1,17 @@
+{
+  "name": "sector-9-demo",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "three": "^0.161.0",
+    "@supabase/supabase-js": "^2.44.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vite": "^5.0.0",
+    "@vercel/node": "^2.15.0"
+  }
+}

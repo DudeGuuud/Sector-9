@@ -1,0 +1,13 @@
+{
+  "id": "scp_173",
+  "model": "/models/placeholder_scp.glb",
+  "behavior": {
+    "type": "chaser",
+    "speed": 4.5,
+    "attackRange": 2.0
+  },
+  "triggers": [
+    {"event": "player_look_away", "action": "activate"},
+    {"event": "player_in_light", "action": "stalk"}
+  ]
+}

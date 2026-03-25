@@ -1,0 +1,20 @@
+{
+  "id": "mission_01",
+  "steps": [
+    {
+      "trigger": "enter_containment",
+      "actions": [
+        {"type": "dialogue", "speaker": "Dr. Hayes", "text": "Containment breach detected in Sector Zeta."},
+        {"type": "sound", "src": "/audio/alarm.ogg", "loop": true},
+        {"type": "spawn", "entityId": "scp_173"}
+      ]
+    },
+    {
+      "trigger": "recover_archive_drive",
+      "actions": [
+        {"type": "dialogue", "speaker": "Control", "text": "Good. Now reach extraction point Gamma."},
+        {"type": "sound", "src": "/audio/alarm.ogg", "loop": false}
+      ]
+    }
+  ]
+}
